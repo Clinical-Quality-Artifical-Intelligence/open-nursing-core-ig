@@ -224,6 +224,12 @@ Or use the **"Cite this repository"** button in the GitHub sidebar ([CITATION.cf
 
 ---
 
+## 🧪 Cross-browser & device testing
+
+This project is tested with BrowserStack
+
+---
+
 ## ⚖️ License
 
 Released under the [MIT License](LICENSE).
